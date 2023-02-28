@@ -19,12 +19,13 @@ All information and code regarding the Time Tracker Demo app is made available u
 ## Desired deliverables (output / vision)
 
 - A public React front-end repository containing at least the basic common front-end engineering principles, practices and design patterns, including but not limited to:
- - SOLID principles
- - Automated testing
- - Continuous Integration / Continuous Deployment
- - Error handling and logging
- - Component driven development
- - Linting
+  - SOLID principles
+  - Onion (Hexagonal / Clean) architecture
+  - Automated testing
+  - Code linting
+  - Continuous Integration / Continuous Deployment
+  - Error handling and logging
+  - Component driven design
 - An automatically built production version that can be used by anyone
 - An automatically built staging environment that can be used by me
 - Educational GIT commit messages and PRs
