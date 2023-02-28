@@ -32,7 +32,7 @@ All information and code regarding the Time Tracker Demo app is made available u
 - A public wiki to help understand the thinking and important design decisions behind the project
 - A public Github project to manage and make transparent the software engineering process
 
-For an extensive list of all principles, practices, patterns and technologies that I aim to support, click here.
+[Click here for an extensive list](Supported-concepts-&-technologies).
 
 
 ## Contact
